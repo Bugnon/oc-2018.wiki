@@ -1,7 +1,7 @@
 # Welcome to the oc-2018 wiki!
 
 ## Exercices en Thymio VPL
-* [2.1	couleurs](2.1	couleurs)
+* 2.1	[couleurs](couleurs)
 * 3.1	vitesse max
 * 4.1	robot de compagnie
 * 4.2	changment d'ordre
