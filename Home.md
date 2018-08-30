@@ -1,18 +1,22 @@
 # Welcome to the oc-2018 wiki!
 
+Premiers pas en robotique avec le robot Thymio
+et l’environnement Aseba/VPL
+
 ## Exercices en Thymio VPL
 * 2.1	[couleurs](couleurs)
-* 3.1	vitesse max
-* 4.1	robot de compagnie
-* 4.2	changment d'ordre
-* 4.3	capteurs horizontaux
-* 5.1	suivre une ligne
-* 5.2	fin de ligne
-* 5.3	différents parcours
-* 5.4	discuter des effets
-* 6.1	code Morse
-* 6.2	démarrer avec un son
-* 6.3	avancer jusque au mur
+* 3.1	[vitesse max](vitesse-max)
+* 4.1	[robot de compagnie](robot-de-compagnie)
+* 4.2	[changment d'ordre](changment-d'ordre)
+* 4.3	[capteurs horizontaux](capteurs-horizontaux)
+* 5.1	[suivre une ligne](suivre-une-ligne)
+* 5.2	[fin de ligne](fin-de-ligne)
+* 5.3	[différents parcours](différents-parcours)
+* 5.4	[discuter des effets](discuter-des-effets)
+* 6.1	[code Morse](code-Morse)
+* 6.2	[démarrer avec un son](démarrer-avec-un-son)
+* 6.3	[avancer jusque au mur](avancer jusque au mur)
+### Mode avancé
 * 7.1	avancer pendant 3s
 * 8.1	robot qui danse
 * 8.2	suivre ligne
@@ -25,14 +29,14 @@
 * 10.2	clignoter toutes les 1s
 
 ## Les créatures de Braitenberg
-[Timide](Timide)
-Indécis
-Paranoiaque
-Entêté
-Désécurisé
-Déterminé
-Insistant
-Attiré et repoussé
-Constant
-Paniqué
-Observateur
+1. [Timide](Timide)
+1. [Indécis](Indécis)
+1. [Paranoiaque](Paranoiaque)
+1. [Entêté](Entêté)
+1. [Désécurisé](Désécurisé)
+1. [Déterminé](Déterminé)
+1. [Insistant](Insistant)
+1. [Attiré et repoussé](Attiré et repoussé)
+1. [Constant](Constant)
+1. [Paniqué](Paniqué)
+1. [Observateur](Observateur)
