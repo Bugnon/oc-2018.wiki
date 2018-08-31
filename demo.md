@@ -1,7 +1,7 @@
 # Markdown Demo
 
 ## Links
-[link text](Home)
+[link to Home](Home)
 ![alt text](https://github.com/Bugnon/oc-2018/blob/master/img/bt-red-green.png)
 
 ## Styles
