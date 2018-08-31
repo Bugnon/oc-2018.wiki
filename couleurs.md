@@ -1,4 +1,4 @@
-[précédent](xxx) - [Home](Home) - [suivant](xxx)
+[précédent](xxx) | [Home](Home) | [suivant](xxx)
 # Ex 2.1 Couleurs
  
 
