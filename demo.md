@@ -1,8 +1,8 @@
 # Markdown Demo
 
 ## Links
-[link text](url)
-![alt text](image url)
+[link text](Home)
+![alt text](https://github.com/Bugnon/oc-2018/blob/master/img/bt-red-green.png)
 
 ## Styles
 **bold** and _italic_ and `code`
@@ -16,4 +16,3 @@
 
 ## Blockquote
 > blockquote
-
