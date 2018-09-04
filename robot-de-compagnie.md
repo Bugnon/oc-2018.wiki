@@ -4,6 +4,7 @@
 Modifiez le comportement du robot de compagnie pour qu’il bouge en avant quand le programme est exécuté et qu’il s’arrête lorsqu’il détecte le bord de la table (ou une bande de ruban adhésif noir).
 ## Thymio VPL
 ![Le programme VPL du robot de compagnie](https://github.com/Bugnon/oc-2018/blob/master/img/Prog-Robot-de-compagnie.png)
+
 Le robot suit l'objet ou la main en fonction des capteurs à l'avant du Thymio. S'il détecte un bord de table, il s'arrête.
 ## Code
 ``
