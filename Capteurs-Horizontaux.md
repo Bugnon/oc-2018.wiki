@@ -16,7 +16,8 @@ capteurs 3 et 4 pour tourner le robot à droite.
 
 ## Code:
 
-`# reset outputs
+`
+# reset outputs
 call sound.system(-1)
 call leds.top(0,0,0)
 call leds.bottom.left(0,0,0)
