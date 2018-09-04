@@ -1,4 +1,4 @@
-[Précédent](changment-d-ordre) | [Home](Home) | [Suivant](suivre-une-ligne)
+[Suivant - Changement d'ordre](changment-d-ordre) | [Home](Home) | [Suivant - Suivre une ligne](suivre-une-ligne)
 
 
 # Ex 4.3 Capteurs horizontaux:
