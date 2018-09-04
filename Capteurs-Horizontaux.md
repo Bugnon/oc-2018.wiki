@@ -29,7 +29,7 @@ onevent buttons
 		emit pair_run 5
 	end
 
-``
+
 onevent prox
 	when prox.horizontal[1] >= 2000 do
 		motor.left.target = -200
@@ -37,7 +37,7 @@ onevent prox
 		emit pair_run 0
 
 	end
-
+``
 	when prox.horizontal[3] >= 2000 do
 		motor.left.target = 200
 		motor.right.target = -200
