@@ -6,3 +6,4 @@ Modifiez le programme de l’exercice précédent pour que le robot tourne à dr
 Il serait bien de pouvoir se rappeller quel capteur était le dernier à perdre le contact avec la ligne afin de faire tourner le robot dans la bonne direction pour retrouver la ligne. Dans le Chapitre 8, nous apprendrons à Thymio à se rappeler ces informations.
 
 ## Programme
+![Ex 5.2 programme](https://github.com/Bugnon/oc-2018/blob/master/img/Programme%20ex%205.2.png)
