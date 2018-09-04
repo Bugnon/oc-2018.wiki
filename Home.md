@@ -8,7 +8,7 @@ et l’environnement Aseba/VPL
 * 2.1	[couleurs](couleurs)
 * 3.1	[vitesse max](vitesse-max)
 * 4.1	[robot de compagnie](robot-de-compagnie)
-* 4.2	[changment d'ordre](changment-d-ordre)
+* 4.2	[changement d'ordre](changement-d-ordre)
 * 4.3	[capteurs horizontaux](capteurs-horizontaux)
 * 5.1	[suivre une ligne](suivre-une-ligne)
 * 5.2	[fin de ligne](fin-de-ligne)
