@@ -1,4 +1,4 @@
-[Précédent - Entêté](entete)  [Home](Home)  [Suivant - Déterminé](detremine)
+[Précédent - Entêté](entete)  |  [Home](Home)  |  [Suivant - Déterminé](detremine)
 
 # Désécurisé
 
