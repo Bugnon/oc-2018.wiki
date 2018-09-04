@@ -29,7 +29,7 @@ onevent buttons
 		emit pair_run 5
 	end
 
-
+``
 onevent prox
 	when prox.horizontal[1] >= 2000 do
 		motor.left.target = -200
