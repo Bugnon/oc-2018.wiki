@@ -16,7 +16,9 @@ capteurs 3 et 4 pour tourner le robot à droite.
 
 ## Code:
 
-` call sound.system(-1)
+
+`
+call sound.system(-1)
 call leds.top(0,0,0)
 call leds.bottom.left(0,0,0)
 call leds.bottom.right(0,0,0)
@@ -35,9 +37,8 @@ onevent prox
 		motor.left.target = -200
 		motor.right.target = 150
 		emit pair_run 0
-
 	end
-``
+
 	when prox.horizontal[3] >= 2000 do
 		motor.left.target = 200
 		motor.right.target = -200
