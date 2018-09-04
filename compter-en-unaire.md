@@ -1,6 +1,7 @@
-[Précédent](avancer-jusque-au-mur) | [Home](Home) | [Suivant](vitesse-max)
-# Ex 2.1 Couleurs
- 
+[Précédent](suivre-ligne) | [Home](Home) | [Suivant](compter-en-modulo-8)
+
+# Exercice 9.1:
+
+Jusqu’à combien pouvons-nous compter sur le Thymio en utilisant la représentation unaire ?
 
 
-Expérimentez avec les sliders pour voir quelles couleurs peuvent être a ichées.
