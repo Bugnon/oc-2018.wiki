@@ -20,3 +20,6 @@ Pour que la partie supérieure du Thymio devienne rouge, il faut appuyer sur le 
  situé en haut de la page VPL. 
 
 Maintenant, vous pouvez appuyer sur le bouton central de votre Thymio et il deviendra rouge. 
+
+Code: 
+![VPL image code](https://github.com/Bugnon/oc-2018/blob/master/img/Capture%20d’écran%202018-09-04%20à%2009.31.09.png?raw=true)
