@@ -8,6 +8,7 @@ Pour ceci, nous allons glisser sur la colonne d'evènements l'image où les quat
 ![VPL image 1](https://github.com/Bugnon/oc-2018/blob/master/img/Capture%20d’écran%202018-09-04%20à%2009.10.17.png?raw=true)
 
 Ensuite, nous allons glisser sur la colonne des actions l'image où les trois couleurs principales du Thymio sont affichées. 
+
 ![VPL image 2](https://github.com/Bugnon/oc-2018/blob/master/img/Capture%20d’écran%202018-09-04%20à%2009.10.35.png?raw=true)
 
 Apres, il faudra appuyer sur le bouton central pour qu'il soit activé et qu'i devienne rouge.
