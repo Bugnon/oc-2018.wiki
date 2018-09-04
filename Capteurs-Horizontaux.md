@@ -36,6 +36,7 @@ onevent prox
 		motor.left.target = -200
 		motor.right.target = 150
 		emit pair_run 0
+``
 	end
 
 	when prox.horizontal[3] >= 2000 do
