@@ -6,3 +6,9 @@
 
 ## Comment procéder?
 Nous allons demander à notre robot Thymio de dire _Bonjour_ en code Morse. Malheureusement, nous ne disposons pas des traits utilisés dans le code Morse. Nous allons donc utiliser des noirs et des blanches pour déterminer les points et les traits respectivement.
+
+## Screenshots
+![Ex 6.1 - Code Morse](https://github.com/Bugnon/oc-2018/blob/master/img/Ex%206.1%20Code%20morse.png)
+
+## Code
+... ...
