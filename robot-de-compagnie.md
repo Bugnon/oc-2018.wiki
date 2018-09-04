@@ -1,2 +1,3 @@
-[précédent](vitesse max) | [Home](Home) | [suivant](changement d'ordre)
+[précédent](https://github.com/Bugnon/oc-2018/wiki/vitesse-max) | [Home](https://github.com/Bugnon/oc-2018/wiki) | [suivant](https://github.com/Bugnon/oc-2018/wiki/changment-d'ordre)
+
 # Robot de compagnie
