@@ -1,4 +1,4 @@
-[précédent](code Morse) | [Home](Home) | [suivant](demo)
+[précédent](codeMorse) | [Home](Home) | [suivant](demo)
 # Ex 2.1 Couleurs
  
 
