@@ -1,4 +1,4 @@
-[précédent](codeMorse) | [Home](Home) | [suivant](demo)
+[précédent](codeMorse) | [Home](Home) | [suivant](vitesse-max)
 # Ex 2.1 Couleurs
  
 
