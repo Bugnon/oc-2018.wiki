@@ -47,3 +47,36 @@ onevent prox
 ```
 ***
 Exercice 2
+```
+# reset outputs
+call sound.system(-1)
+call leds.top(0,0,0)
+call leds.bottom.left(0,0,0)
+call leds.bottom.right(0,0,0)
+call leds.circle(0,0,0,0,0,0,0,0)
+
+onevent prox
+	when prox.horizontal[2] >= 2000 do
+		motor.left.target = 200
+		motor.right.target = 200
+		emit pair_run 0
+	end
+
+	when prox.horizontal[0] >= 2000 do
+		motor.left.target = -200
+		motor.right.target = 200
+		emit pair_run 1
+	end
+
+	when prox.horizontal[4] >= 2000 do
+		motor.left.target = 200
+		motor.right.target = 400
+		emit pair_run 2
+	end
+
+```
+***
+Exercice 3
+```
+
+```
