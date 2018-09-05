@@ -7,7 +7,7 @@ Modifiez le comportement du robot de compagnie pour qu’il bouge en avant quand
 
 Le robot suit l'objet ou la main en fonction des capteurs à l'avant du Thymio. S'il détecte un bord de table, il s'arrête. Les leds du dessus indiquent son état. En rouge s'il est arrêté et en vert s'il fonctionne.
 ## Code
-`reset outputs
+```reset outputs
 call sound.system(-1)
 call leds.top(0,0,0)
 call leds.bottom.left(0,0,0)
@@ -43,4 +43,4 @@ onevent prox
 		emit pair_run 3
 	end
 
-`
+```
