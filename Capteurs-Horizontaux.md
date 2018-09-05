@@ -16,24 +16,17 @@ capteurs 3 et 4 pour tourner le robot à droite.
 
 
 ```
+# reset outputs
 call sound.system(-1)
 call leds.top(0,0,0)
 call leds.bottom.left(0,0,0)
 call leds.bottom.right(0,0,0)
 call leds.circle(0,0,0,0,0,0,0,0)
 
-onevent buttons
-	when button.center == 1 do
-		motor.left.target = 0
-		motor.right.target = 0
-		emit pair_run 5
-	end
-
-
 onevent prox
 	when prox.horizontal[1] >= 2000 do
 		motor.left.target = -200
-		motor.right.target = 150
+		motor.right.target = 200
 		emit pair_run 0
 	end
 
@@ -44,20 +37,20 @@ onevent prox
 	end
 
 	when prox.horizontal[0] >= 2000 and prox.horizontal[1] >= 2000 do
-		motor.left.target = -350
-		motor.right.target = 350
+		motor.left.target = -500
+		motor.right.target = 500
 		emit pair_run 2
 	end
 
 	when prox.horizontal[3] >= 2000 and prox.horizontal[4] >= 2000 do
-		motor.left.target = 350
-		motor.right.target = -400
+		motor.left.target = 500
+		motor.right.target = -500
 		emit pair_run 3
 	end
 
 	when prox.horizontal[5] >= 2000 and prox.horizontal[6] >= 2000 do
-		motor.left.target = 200
-		motor.right.target = 200
+		motor.left.target = 250
+		motor.right.target = 250
 		emit pair_run 4
 	end
 ```
