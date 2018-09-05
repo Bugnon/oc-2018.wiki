@@ -13,9 +13,14 @@ fois changer à chaque seconde la direction dans laquelle le robot tourne. Indic
 des états pour retenir la direction actuelle et un minuteur pour changer d’état.
 
 ## Thymio VPL
+Exercice 1
 
 ![RobotParano1](https://github.com/Bugnon/oc-2018/blob/master/img/RobotParano1.PNG)
+
 Lorsque le capteur avant détecte un objet, il avancera. En revanche lorsque ce dernier ne capte rien, il tourne à gauche.
+***
+Exercice 2
+
 ## Code
 Exercice 1
 ```
