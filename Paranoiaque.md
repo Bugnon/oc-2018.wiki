@@ -29,6 +29,7 @@ Exercice 3
 
 ![RobotParano3](https://github.com/Bugnon/oc-2018/blob/master/img/RobotParano3.PNG)
 
+Les deux premières lignes sont à peu près similaires à l'exercice 1. La ligne deux ajoute néanmoins un état allumé lorsque le Thymio ne détecte rien et lance un timer de 1sec. Lorsque ce timer est écoulé, Thymio effectue la troisième ligne d'événement, où il va tourner cette fois-ci à droite et enclenché un timer de 1sec encore une fois. Il passe également son état à éteint. Lorsque le timer s'éteint alors que l'état est éteint. Thymio effectue alors la dernière ligne d’événement, qui lui fait tourner à gauche et enclenche un timer de 1sec tout en allumant l'état. En conclusion, si Thymio ne détecte pas d'objet devant lui, il tourner 1sec à gauche puis 1sec à droite en boucle.
 
 ## Code
 Exercice 1
