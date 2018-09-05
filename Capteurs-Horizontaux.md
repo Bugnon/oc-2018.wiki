@@ -17,11 +17,11 @@ capteurs 3 et 4 pour tourner le robot à droite.
    
 La deuxième pair fait tourner le robot à droite en reculant avec la roue droite et avançant avec la roue gauche, quand le capteur 3 détecte un objet à proximité.  
     
-Enfin la troisième pair nous fait fortement tourner à gauche, quand les capteurs 0 et 1 détectent des objets à proximité, en reculant à pleine vitesse avec la roue gauche, et en avançant à pleine vitesse avec la roue droite.   
+Enfin la troisième pair nous fait **fortement** tourner à gauche, quand les capteurs 0 et 1 détectent des objets à proximité, en reculant à pleine vitesse avec la roue gauche, et en avançant à pleine vitesse avec la roue droite.   
 
 ![](https://github.com/Bugnon/oc-2018/blob/master/img/ex-4.3-2.PNG?raw=true)
 
- La 4ème pair, permet au robot de tourner fortement à droite quand les capteurs 3 et 4 détectent un objet à proximité. Il tourne en reculant à vitesse maximum avec la roue droite, et en avançant à vitesse maximum avec la roue gauche.  
+ La 4ème pair, permet au robot de tourner **fortement** à droite quand les capteurs 3 et 4 détectent un objet à proximité. Il tourne en reculant à vitesse __maximum__ avec la roue droite, et en avançant à vitesse __maximum__ avec la roue gauche.  
     
 Pour finir la cinquième pair met en lien la détection d'objets à proximité avec les capteurs 5 et 6, et un robot qui avance gentiment.
 
