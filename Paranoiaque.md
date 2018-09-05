@@ -27,6 +27,9 @@ Lorsque le capteur avant détecte un objet, le Thymio avance, lorsque c'est le c
 ***
 Exercice 3
 
+![RobotParano3](https://github.com/Bugnon/oc-2018/blob/master/img/RobotParano3.PNG)
+
+
 ## Code
 Exercice 1
 ```
@@ -84,5 +87,60 @@ onevent prox
 ***
 Exercice 3
 ```
+# variables for state
+var state[4] = [0,0,0,0]
+var new_state[4] = [0,0,0,0]
 
+# stop timer 0
+timer.period[0] = 0
+# reset outputs
+call sound.system(-1)
+call leds.top(0,0,0)
+call leds.bottom.left(0,0,0)
+call leds.bottom.right(0,0,0)
+call leds.circle(0,0,0,0,0,0,0,0)
+
+# subroutine to display the current state
+sub display_state
+	call leds.circle(0,state[1]*32,0,state[3]*32,0,state[2]*32,0,state[0]*32)
+
+onevent prox
+	when prox.horizontal[2] >= 2000 do
+		motor.left.target = 200
+		motor.right.target = 200
+		emit pair_run 0
+	end
+
+	when prox.horizontal[2] <= 1000 do
+		new_state[0] = 1
+		motor.left.target = -200
+		motor.right.target = 200
+		timer.period[0] = 1000
+		emit pair_run 1
+	end
+
+	call math.copy(state, new_state)
+	callsub display_state
+
+
+onevent timer0
+	timer.period[0] = 0
+	if state[0] == 1 then
+		new_state[0] = 0
+		motor.left.target = 200
+		motor.right.target = -200
+		timer.period[0] = 1000
+		emit pair_run 2
+	end
+
+	if state[0] == 0 then
+		new_state[0] = 1
+		motor.left.target = -200
+		motor.right.target = 200
+		timer.period[0] = 1000
+		emit pair_run 3
+	end
+
+	call math.copy(state, new_state)
+	callsub display_state
 ```
