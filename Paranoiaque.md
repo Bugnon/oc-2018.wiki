@@ -15,7 +15,7 @@ des états pour retenir la direction actuelle et un minuteur pour changer d’é
 ## Thymio VPL
 
 ## Code
-Exercice 1)
+Exercice 1
 ```
 # reset outputs
 call sound.system(-1)
