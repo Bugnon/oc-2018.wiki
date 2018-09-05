@@ -6,9 +6,16 @@
    
 Si le capteur gauche ne détecte pas d’objet, allumez le moteur droit du robot et éteignez le moteur gauche. Si un objet est détecté par le capteur gauche, allumez le moteur gauche et éteignez le moteur droit. Le robot devrait alors suivre un mur à sa gauche. Indice : Voir la référence Annexe B sur les virages avec Thymio.
    
-## thymio VPL:
+## Thymio VPL:
    
-
+![Si photo indisponible nous contacter!](https://github.com/Bugnon/oc-2018/blob/master/img/desecurise-1.PNG?raw=true)
+   
+la première pair signifie que si le capteur 0 (cf. [définitions des numéraux des capteurs en haut de page](https://github.com/Bugnon/oc-2018/wiki/capteurs-horizontaux)) ne détecte rien, alors le robot avance en allumant le moteur droit et en éteignant le moteur gauche.   
+la deuxième pair signifie que si  le capteur 0 détecte quelque chose, alors le moteur droit s’arrête et le moteur gauche avance.   
+   
+![Si photo indisponible nous contacter!](https://github.com/Bugnon/oc-2018/blob/master/img/desecurise-2.PNG?raw=true)
+   
+Ces deux pairs permettent de mettre en marche et d'arrêter le robot.
    
 ## Code:
        
