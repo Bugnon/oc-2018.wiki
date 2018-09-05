@@ -12,9 +12,9 @@ call sound.system(-1)
 call leds.top(0,0,0)
 call leds.bottom.left(0,0,0)
 call leds.bottom.right(0,0,0)
-call leds.circle(0,0,0,0,0,0,0,0)
+call leds.circle(0,0,0,0,0,0,0,0)`
 
-onevent prox
+`onevent prox
 	when prox.horizontal[2] >= 2000 do
 		motor.left.target = 200
 		motor.right.target = 200
