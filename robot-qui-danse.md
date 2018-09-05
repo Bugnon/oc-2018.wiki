@@ -4,4 +4,4 @@
 Écrivez un programme qui fasse danser le robot : il tourne à gauche sur place durant
 deux secondes, puis tourne à droite sur place durant trois secondes. Ces mouvement
 se répètent indéfiniment.
-##Thymio VPL
+## Thymio VPL
