@@ -21,6 +21,12 @@ Lorsque le capteur avant détecte un objet, il avancera. En revanche lorsque ce 
 ***
 Exercice 2
 
+![RobotParano2](https://github.com/Bugnon/oc-2018/blob/master/img/RobotParano2.PNG)
+
+Lorsque le capteur avant détecte un objet, le Thymio avance, lorsque c'est le capteur gauche, il tourne à gauche et pour le capteur de droite, il tourne à droite. Trois actions, trois lignes.
+***
+Exercice 3
+
 ## Code
 Exercice 1
 ```
