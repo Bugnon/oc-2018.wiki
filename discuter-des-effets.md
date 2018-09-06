@@ -1,1 +1,1 @@
-[Précédent](https://github.com/Bugnon/oc-2018/wiki/differents-parcours)|[Home](https://github.com/Bugnon/oc-2018/wiki)|[Suivant](https://github.com/Bugnon/oc-2018/wiki/différents-parcours)
+[Précédent](https://github.com/Bugnon/oc-2018/wiki/differents-parcours)|[Home](https://github.com/Bugnon/oc-2018/wiki)|[Suivant](https://github.com/Bugnon/oc-2018/wiki/code-Morse)
