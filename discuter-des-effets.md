@@ -13,5 +13,5 @@ capacités du robot à suivre une ligne :
 — Il y a **plus** que deux capteurs de sol sous le robot.
 
 
-## Comment procéder?
-Nous allons demander à notre robot Thymio de dire _Bonjour_ en code Morse. Malheureusement, nous ne disposons pas des traits utilisés dans le code Morse. Nous allons donc utiliser des noirs et des blanches pour déterminer les points et les traits respectivement.
+### L’événement de lecture des capteurs de sol devient plus ou moins **fréquent**
+Il est utile de bien régler la fréquence de lecture des capteurs car si le robot...
