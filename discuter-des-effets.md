@@ -3,10 +3,13 @@
 # Ex 5.4
 ## But de l'exercice
 
-Discutez les effets que les modifications suivantes au Thymio auraient sur les capacités du robot à suivre une ligne :
+Discutez les eets que les modifications suivantes au Thymio auraient sur les
+capacités du robot à suivre une ligne :
 
 — L’événement de lecture des capteurs de sol devient plus ou moins fréquent.
+
 — Les capteurs sont plus éloignés ou proche l’un de l’autre.
+
 — Il y a plus que deux capteurs de sol sous le robot.
 
 
