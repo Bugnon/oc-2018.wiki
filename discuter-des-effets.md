@@ -8,7 +8,7 @@ capacités du robot à suivre une ligne :
 
 — L’événement de lecture des capteurs de sol devient plus ou moins **fréquent**.
 
-— Les capteurs sont plus **éloignés **ou **proche **l’un de l’autre.
+— Les capteurs sont plus **éloignés**ou **proche**l’un de l’autre.
 
 — Il y a **plus** que deux capteurs de sol sous le robot.
 
