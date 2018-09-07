@@ -18,7 +18,7 @@ Il est utile de bien régler la fréquence de lecture des capteurs car si le rob
 
 ### Les capteurs sont **plus** éloignés ou proche l’un de l’autre.
 
-Hh
+Il est important de réfléchir au positionnement des capteurs de sol car si il y a trop d’espace entre eux le robot n’arriverait pas à suivre la ligne à moins qu’elle soit assez large. Par contre si les capteurs sont trop proche l’un de l’autre, le problème serait que les deux capteurs pourraient ne plus voir la ligne en même temps. Le robot serait donc perdu
 
 ### Il y a **plus** que deux capteurs de sol sous le robot.
 
