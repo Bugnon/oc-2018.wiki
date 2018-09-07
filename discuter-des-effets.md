@@ -22,4 +22,4 @@ Il est important de réfléchir au positionnement des capteurs de sol car si il 
 
 ### Il y a **plus** que deux capteurs de sol sous le robot.
 
-Hh
+Le robot Thymio contient deux capteurs de sols à l’avant. Cela permet déjà de savoir de quel côté se déroule une action mais si il en avait plus, il serait capable de mieux comprendre l’environnement qui l’entoure et serait capable de mieux réagir à certaine situation comme lorsqu’il doit suivre une ligne. Cela permettrait au programmeur de créer un programme qui réagirait mieux aux différents obstacles. 
