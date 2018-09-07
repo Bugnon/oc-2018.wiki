@@ -17,3 +17,9 @@ capacités du robot à suivre une ligne :
 Il est utile de bien régler la fréquence de lecture des capteurs car si le robot n’effectue pas de lecture assez fréquemment il pourrait ne pas s’appercevoir qu’il a quitté la line. Tandis que si il en fait trop régulièrement cela pourrrait surcharger le robot d’information et qu’il n’arrive pas à analyser toutes les données et donc pourrait ne plus réussir à suivre  la ligne.
 
 ### Les capteurs sont **plus** éloignés ou proche l’un de l’autre.
+
+Hh
+
+### Il y a **plus** que deux capteurs de sol sous le robot.
+
+Hh
