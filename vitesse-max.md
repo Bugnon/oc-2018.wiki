@@ -1,8 +1,9 @@
 [Précédent](couleurs) | [Home](Home) | [Suivant](robot-de-compagnie)
 
-# Ex 3.1 Vitesse Max
+# Exercice 3.1 : Vitesse Max
 
-## Exercice 3.1
+## Donnée
+
 Modifiez la **vitesse** du _bloc action moteurs_ de Thymio. À sa **vitesse maximale**, Thymio est-il toujours _capable de s’arrêter avant le bord de la table_? Si non, à partir de quelle vitesse le robot ne peut plus s’arrêter? Pouvez-vous empêcher le robot de tomber s’il va en arrière?
 
 ## Réponses
