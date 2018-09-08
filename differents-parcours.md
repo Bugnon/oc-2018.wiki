@@ -34,6 +34,8 @@ onevent prox
 		emit pair_run 3
 	end
 ```
+![VPL image 1](https://github.com/Bugnon/oc-2018/blob/master/img/parcours-virages-doux.PNG?raw=true)
+
 
 #### _Un parcours avec des virages serrés:_
 
@@ -65,4 +67,4 @@ onevent prox
 		emit pair_run 3
 	end
 ```
-![VPL image 1](https://github.com/Bugnon/oc-2018/blob/master/img/parcours-virages-serres.PNG?raw=true)
+![VPL image 2](https://github.com/Bugnon/oc-2018/blob/master/img/parcours-virages-serres.PNG?raw=true)
