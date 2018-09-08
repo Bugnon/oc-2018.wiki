@@ -143,4 +143,3 @@ onevent mic
 	callsub display_state
 
 ```
-![VPL image 1](https://github.com/Bugnon/oc-2018/blob/master/img/compter-de-0-a-15.PNG?raw=true)
