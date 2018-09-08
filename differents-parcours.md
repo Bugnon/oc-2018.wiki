@@ -8,7 +8,8 @@
 
 ##### Afin de suivre un chemin avec des virages doux il faut que quand le rebot détecte qu'il quitte le chemin il réagisse de manière **douce**. C'est-à-dire qu'il faut que le rebot tourne délicatement du sens opposé du détecteur qui ne détecte plus la ligne. 
 
- ```onevent prox
+ ```
+onevent prox
 	when prox.ground.delta[0] >= 450 and prox.ground.delta[1] <= 400 do
 		motor.left.target = 150
 		motor.right.target = 0
