@@ -37,4 +37,6 @@ onevent prox
 		emit pair_run 4
 	end
 ```
+![VPL image 1](https://github.com/Bugnon/oc-2018/blob/master/img/braitenberg.PNG?raw=true)
+
 
