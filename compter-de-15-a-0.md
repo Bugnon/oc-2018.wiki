@@ -2,7 +2,7 @@
 # Exercice 9.4 
 ## Compter de 15 à 0
 
-### Cette exercice a pour but de faire compter le Thymio de 15 à 0. Pour cela nous avons utilisé les état allumé et éteint pour compter en base 2. 
+### Cette exercice a pour but de faire compter le Thymio de 15 à 0. Pour cela nous avons utilisé les états allumé et éteint pour compter en base 2. 
 
 ```
 onevent buttons
