@@ -34,3 +34,34 @@ onevent prox
 		emit pair_run 3
 	end
 ```
+
+#### Un parcours avec des virages serrés:
+
+##### Afin de suivre un chemin avec des virages serrés il faut que quand le rebot détecte qu'il quitte le chemin il réagisse de manière **rapide**. C'est-à-dire qu'il faut que le rebot tourne rapidement du sens opposé du détecteur qui ne détecte plus la ligne.
+
+```
+onevent prox
+	when prox.ground.delta[0] >= 450 and prox.ground.delta[1] >= 450 do
+		motor.left.target = 0
+		motor.right.target = 0
+		emit pair_run 0
+	end
+
+	when prox.ground.delta[0] <= 400 and prox.ground.delta[1] <= 400 do
+		motor.left.target = 250
+		motor.right.target = 250
+		emit pair_run 1
+	end
+
+	when prox.ground.delta[0] <= 400 and prox.ground.delta[1] >= 450 do
+		motor.left.target = 0
+		motor.right.target = 500
+		emit pair_run 2
+	end
+
+	when prox.ground.delta[0] >= 450 and prox.ground.delta[1] <= 400 do
+		motor.left.target = 500
+		motor.right.target = 0
+		emit pair_run 3
+	end
+```
