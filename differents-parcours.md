@@ -65,3 +65,4 @@ onevent prox
 		emit pair_run 3
 	end
 ```
+![VPL image 1](https://github.com/Bugnon/oc-2018/blob/master/img/parcours-virages-serres.png?raw=true)
