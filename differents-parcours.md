@@ -35,7 +35,7 @@ onevent prox
 	end
 ```
 
-#### Un parcours avec des virages serrés:
+#### _Un parcours avec des virages serrés:_
 
 ##### Afin de suivre un chemin avec des virages serrés il faut que quand le rebot détecte qu'il quitte le chemin il réagisse de manière **rapide**. C'est-à-dire qu'il faut que le rebot tourne rapidement du sens opposé du détecteur qui ne détecte plus la ligne.
 
