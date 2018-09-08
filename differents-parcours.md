@@ -1,1 +1,1 @@
-[précédent](fin-de-ligne) | [Home](Home) | [suivant](vitesse-max)
+[précédent](fin-de-ligne) | [Home](Home) | [suivant](discuter-des-effets)
