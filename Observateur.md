@@ -10,8 +10,7 @@ avant de s’éteindre ; pendant ce temps, la lumière ne change pas.
 
 ### Thymio VPL
 
-![Configuration]
-empty
+![configuration](https://github.com/Bugnon/oc-2018/blob/master/img/Capture%20d'e%CC%81cran%202018-09-10%2017.51.18.png?raw=true)
 
 ### Code
 
