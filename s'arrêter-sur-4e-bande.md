@@ -5,7 +5,7 @@
 Coller des petites bandes de ruban adhésif noir (ou dessinez simplement) à intervalles réguliers sur une surface blanche. Écrivez ensuite un programme qui fait que Thymio avance et s’arrête lorsqu’il passe sur la quatrième bande.
 
 ## Code :
-´´´
+```
 # variables for state
 var state[4] = [0,0,0,0]
 var new_state[4] = [0,0,0,0]
@@ -65,4 +65,4 @@ onevent prox
 		motor.left.target = 0
 		motor.right.target = 0
 	end
-´´´
+```
