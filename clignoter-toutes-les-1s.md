@@ -7,8 +7,7 @@ Faire clignoter toutes les secondes le Thymio d'une lumière rouge
 
 ### Thymio VPL
 
-![Configuration]
-empty
+![configuration](https://github.com/Bugnon/oc-2018/blob/master/img/10.2.png?raw=true)
 
 ### Code
 
