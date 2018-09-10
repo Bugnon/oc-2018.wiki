@@ -15,5 +15,9 @@ Dans un deuxième temps, il faut placer en dessous de l'événement et l'action 
 
 image
 
- 
+Pour que le Thymio avance jusqu'un mur, il faut appuyer sur le logo "play" clignotant entre bleu et vert VPL -image- situé en haut de la page VPL.
 
+Maintenant, vous pouvez appuyer sur le bouton en forme de triangle et votre Thymio avancera jusqu'à votre mur. 
+
+`Code:`
+ 
