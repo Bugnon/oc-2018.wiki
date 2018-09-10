@@ -52,7 +52,7 @@ Le problème de ce programme est que le Thymio fait du bruit lorsqu'il démarre.
 
 ### Thymio VPL
 
-
+![configuration](https://github.com/Bugnon/oc-2018/blob/master/img/6.2%20programme%202.png?raw=true)
 
 empty
 
