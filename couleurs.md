@@ -24,4 +24,4 @@ Maintenant, vous pouvez appuyer sur le bouton central de votre Thymio et il devi
 `Code:` 
 
 
-`![VPL image code](https://github.com/Bugnon/oc-2018/blob/master/img/Capture%20d’écran%202018-09-04%20à%2009.31.09.png?raw=true)`
+![VPL image code](https://github.com/Bugnon/oc-2018/blob/master/img/Capture%20d’écran%202018-09-04%20à%2009.31.09.png?raw=true)
