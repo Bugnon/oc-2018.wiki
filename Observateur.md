@@ -1,4 +1,4 @@
-[Précédent](Paniqué) | [Home](Home) 
+[Précédent](Panique) | [Home](Home) 
 
 # Créature de Braitenberg
 
