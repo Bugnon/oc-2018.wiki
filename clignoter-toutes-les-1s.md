@@ -1,4 +1,4 @@
-[Précédent](Angle) | [Home](Home) | Timide)
+[Précédent](Angles) | [Home](Home) | Timide)
 
 # Ex 10.2 
 
