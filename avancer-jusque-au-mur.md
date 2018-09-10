@@ -11,3 +11,9 @@ Ensuite, nous allons glisser sur la colonne des actions l'image qui nous permet 
 
 image
 
+Dans un deuxième temps, il faut placer en dessous de l'événement et l'action choisie avant, un nouvel événement où il faudra appuyer sur le carré central, et qu'il devienne rouge, afin que le robot comprenne que quand il s'approche d'un obstacle, dans ce cas-ci un mur, il le détecte. Pour qu'il s'arrête devant cet obstacle, il faut glisser dans la colonne des actions la même action mise au-dessus sauf que les carrés centraux ne sont ni glissés ver le haut, ni vers le bas, pour que le robot reste immobile. 
+
+image
+
+ 
+
