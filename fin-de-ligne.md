@@ -7,8 +7,10 @@ Il serait bien de pouvoir se rappeller quel capteur était le dernier à perdre 
 
 ## Programme
 ![Ex 5.2 programme](https://github.com/Bugnon/oc-2018/blob/master/img/Exercice%205.2.png)
+
 ##Code
-'''# reset outputs
+
+``# reset outputs
 call sound.system(-1)
 call leds.top(0,0,0)
 call leds.bottom.left(0,0,0)
@@ -38,4 +40,4 @@ onevent prox
 		motor.left.target = 300
 		motor.right.target = -300
 		emit pair_run 3
-	end'''
+	end``
