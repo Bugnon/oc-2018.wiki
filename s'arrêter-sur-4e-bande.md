@@ -8,7 +8,10 @@ Coller des petites bandes de ruban adhésif noir (ou dessinez simplement) à int
 Il faut incrémenter une variable à chaque passage sur une ligne. Par exemple, lors du passage de la troisième ligne, il faut l'action suivante :
 
 ![IMG](https://github.com/Bugnon/oc-2018/blob/master/img/9.5_img.PNG)
-## Code :
+
+Pour passer le nombre de 2 à 3 lors du passage sur la ligne.
+
+# Code :
 ```
 # variables for state
 var state[4] = [0,0,0,0]
