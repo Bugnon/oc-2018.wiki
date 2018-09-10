@@ -1,6 +1,6 @@
 [Précédent](https://github.com/Bugnon/oc-2018/wiki/Attire-et-repousse)|[Home](https://github.com/Bugnon/oc-2018/wiki)|[Suivant](https://github.com/Bugnon/oc-2018/wiki/Panique)
 
-# Braitenberg "Constant" :
+# Braitenberg "Constant"
 
 ## But :
 
@@ -12,4 +12,4 @@ Chaque fois qu’on donne une tappe au robot, celui-ci passe à l’état suivan
 
 ## Code :
 
-´´´v´´´
+‘’’v’’’
