@@ -13,7 +13,7 @@ mains et le fasse s’arrêter lorsque vous touchez un bouton
 
 ### Thymio VPL
 
-![Configuration](https://github.com/Bugnon/oc-2018/blob/master/img/Capture%20d'e%CC%81cran%202018-09-10%2014.27.03.png?raw=true)
+![configuration](https://github.com/Bugnon/oc-2018/commit/3a4426e967ea592ce696c047fb98e5113ca2bd01)
 
 empty
 
