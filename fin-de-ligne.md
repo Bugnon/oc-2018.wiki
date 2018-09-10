@@ -8,9 +8,12 @@ Il serait bien de pouvoir se rappeller quel capteur était le dernier à perdre 
 ## Programme
 ![Ex 5.2 programme](https://github.com/Bugnon/oc-2018/blob/master/img/Exercice%205.2.png)
 
-##Code
+## Explication
+Si les deux capteurs du dessous sont sur la ligne, le robot va tout droit. Quand les deux capteurs ne sont plus sur la ligne, c'est-à-dire que le robot a atteint la fin de la ligne ou bien il y a un angle de 90° ou plus, le robot se met a tourner vers la droite avant que ses deux capteurs retrouvent une ligne. Si seulement un des deux capteurs sort de la ligne, le robot va tourner lentement pour ajuster sa trajectoire et se remettre sur la ligne.
 
-``# reset outputs
+## Code
+```
+# reset outputs
 call sound.system(-1)
 call leds.top(0,0,0)
 call leds.bottom.left(0,0,0)
@@ -40,4 +43,5 @@ onevent prox
 		motor.left.target = 300
 		motor.right.target = -300
 		emit pair_run 3
-	end``
+	end
+```
