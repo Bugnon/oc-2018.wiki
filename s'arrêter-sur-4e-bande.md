@@ -4,6 +4,9 @@
 ## But de l'exercice :
 Coller des petites bandes de ruban adhésif noir (ou dessinez simplement) à intervalles réguliers sur une surface blanche. Écrivez ensuite un programme qui fait que Thymio avance et s’arrête lorsqu’il passe sur la quatrième bande.
 
+## VPL :
+Il faut incrémenter une variable à chaque ligne. Par exemple, lors qu
+![IMG](https://github.com/Bugnon/oc-2018/blob/master/img/9.5_img.PNG)
 ## Code :
 ```
 # variables for state
