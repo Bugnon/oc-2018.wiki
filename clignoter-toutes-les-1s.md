@@ -3,7 +3,7 @@
 # Ex 10.2 
 
 ## Donnée
-Faire clignoter toutes les secondes le Thymio
+Faire clignoter toutes les secondes le Thymio d'un lumière rouge
 
 ### Thymio VPL
 
