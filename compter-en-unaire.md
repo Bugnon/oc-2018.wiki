@@ -23,7 +23,7 @@ Cette troisième ligne permet de représenter le chiffre 3 sur le robot.
 Cette quatrième ligne permet de représenter le chiffre 4 sur le robot.   
    
 ![Si photo indisponible nous contacter!](https://github.com/Bugnon/oc-2018/blob/master/img/ex-9.1-5.PNG?raw=true)   
-Cette ligne permet de revenir au chiffre 0, et donc de faire une boucle infinie 0,1,2,3,0,1,2,3...   
+Cette ligne permet de revenir au chiffre 0, et donc de faire une boucle infinie 0,1,2,3,4,0,1,2,3,4...   
    
 
 ## Code:   
