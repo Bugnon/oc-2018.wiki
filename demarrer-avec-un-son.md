@@ -14,7 +14,8 @@ mains et le fasse s’arrêter lorsque vous touchez un bouton
 ### Thymio VPL
 
 ![configuration](https://github.com/Bugnon/oc-2018/blob/master/img/6.2%20programme%201.png?raw=true)
-
+ 
+### Code
 ```
 # setup threshold for detecting claps
 mic.threshold = 250
