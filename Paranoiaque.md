@@ -13,26 +13,26 @@ fois changer à chaque seconde la direction dans laquelle le robot tourne. Indic
 des états pour retenir la direction actuelle et un minuteur pour changer d’état.
 
 ## Thymio VPL
-Exercice 1
+**Exercice 1**
 
 ![RobotParano1](https://github.com/Bugnon/oc-2018/blob/master/img/RobotParano1.PNG)
 
 Lorsque le capteur avant détecte un objet, il avancera. En revanche lorsque ce dernier ne capte rien, il tourne à gauche.
 ***
-Exercice 2
+**Exercice 2**
 
 ![RobotParano2](https://github.com/Bugnon/oc-2018/blob/master/img/RobotParano2.PNG)
 
 Lorsque le capteur avant détecte un objet, le Thymio avance, lorsque c'est le capteur gauche, il tourne à gauche et pour le capteur de droite, il tourne à droite. Trois actions, trois lignes.
 ***
-Exercice 3
+**Exercice 3**
 
 ![RobotParano3](https://github.com/Bugnon/oc-2018/blob/master/img/RobotParano3.PNG)
 
 Les deux premières lignes sont à peu près similaires à l'exercice 1. La ligne deux ajoute néanmoins un état allumé lorsque le Thymio ne détecte rien et lance un timer de 1sec. Lorsque ce timer est écoulé, Thymio effectue la troisième ligne d'événement, où il va tourner cette fois-ci à droite et enclenché un timer de 1sec encore une fois. Il passe également son état à éteint. Lorsque le timer s'éteint alors que l'état est éteint. Thymio effectue alors la dernière ligne d’événement, qui lui fait tourner à gauche et enclenche un timer de 1sec tout en allumant l'état. En conclusion, si Thymio ne détecte pas d'objet devant lui, il tourner 1sec à gauche puis 1sec à droite en boucle.
 
 ## Code
-Exercice 1
+**Exercice 1**
 ```
 # reset outputs
 call sound.system(-1)
@@ -56,7 +56,7 @@ onevent prox
 
 ```
 ***
-Exercice 2
+**Exercice 2**
 ```
 # reset outputs
 call sound.system(-1)
@@ -86,7 +86,7 @@ onevent prox
 
 ```
 ***
-Exercice 3
+**Exercice 3**
 ```
 # variables for state
 var state[4] = [0,0,0,0]
