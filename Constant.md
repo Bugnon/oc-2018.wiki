@@ -6,10 +6,6 @@
 
 Chaque fois qu’on donne une tappe au robot, celui-ci passe à l’état suivant : d’abord il avance, ensuite il tourne à gauche, puis à droite, puis recule, puis recommemce.
 
-## Thymio VPL :
-
-
-
 ## Code :
 
 ```
