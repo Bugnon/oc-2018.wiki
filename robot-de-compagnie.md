@@ -1,4 +1,4 @@
-[Précédent](vitesse-max) | [Home](home) | [Suivant](changment-dordre)
+[Précédent](vitesse-max) | [Home](home) | [Suivant](changment-d-ordre)
 
 # Ex 4.1 : Robot de compagnie
 Modifiez le comportement du robot de compagnie pour qu’il bouge en avant quand le programme est exécuté et qu’il s’arrête lorsqu’il détecte le bord de la table (ou une bande de ruban adhésif noir).
