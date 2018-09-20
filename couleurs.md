@@ -1,9 +1,9 @@
 [précédent](avancer-jusque-au-mur) | [Home](Home) | [suivant](vitesse-max)
-# **Ex 2.1 Couleurs**
-###  _Le but de cet exercice est de changer les couleurs de notre Thymio avec le programme VPL._
+# Ex 2.1 Couleurs
+##  Le but de cet exercice est de changer les couleurs de notre Thymio avec le programme VPL.
 
 Pour commencer, vous devez  tout d'abord brancher votre Thymio sur votre ordinateur et ouvrir VPL. 
-Vous décidez de changer la couleur de votre robot en rouge lorsque vous appuyez sur son bouton central.
+Vous décidez de changer la couleur de votre robot en rouge lorsque vous appuyez sur son _bouton central_.
 Pour ceci, nous allons glisser sur la colonne d'evènements l'image où les quatre boutons principaux du Thymio sont affichés. 
 ![VPL image 1](https://github.com/Bugnon/oc-2018/blob/master/img/Capture%20d’écran%202018-09-04%20à%2009.10.17.png?raw=true)
 
