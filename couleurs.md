@@ -21,7 +21,17 @@ Pour que la partie supérieure du Thymio devienne rouge, il faut appuyer sur le 
 
 Maintenant, vous pouvez appuyer sur le bouton central de votre Thymio et il deviendra rouge. 
 
-`Code:` 
+'''Code:
+# reset outputs
+call sound.system(-1)
+call leds.top(0,0,0)
+call leds.bottom.left(0,0,0)
+call leds.bottom.right(0,0,0)
+call leds.circle(0,0,0,0,0,0,0,0)
 
-
-![VPL image code](https://github.com/Bugnon/oc-2018/blob/master/img/Capture%20d’écran%202018-09-04%20à%2009.31.09.png?raw=true)
+onevent buttons
+	when button.center == 1 do
+		call leds.top(32,0,0)
+		emit pair_run 0
+	end'''
+ 
