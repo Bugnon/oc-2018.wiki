@@ -21,7 +21,7 @@ Pour que la partie supérieure du Thymio devienne rouge, il faut appuyer sur le 
 
 Maintenant, vous pouvez appuyer sur le bouton central de votre Thymio et il deviendra rouge. 
 
-'''Code:
+`Code:
 # reset outputs
 call sound.system(-1)
 call leds.top(0,0,0)
@@ -33,5 +33,5 @@ onevent buttons
 	when button.center == 1 do
 		call leds.top(32,0,0)
 		emit pair_run 0
-	end'''
+	end`
  
