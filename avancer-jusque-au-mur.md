@@ -16,5 +16,28 @@ Pour que le Thymio avance jusqu'un mur, il faut appuyer sur le logo "play" clign
 
 Maintenant, vous pouvez appuyer sur le bouton en forme de triangle et votre Thymio avancera jusqu'à votre mur. 
 
-Code:
+```Code:
+# reset outputs
+call sound.system(-1)
+call leds.top(0,0,0)
+call leds.bottom.left(0,0,0)
+call leds.bottom.right(0,0,0)
+call leds.circle(0,0,0,0,0,0,0,0)
+
+onevent buttons
+	when button.forward == 1 do
+		motor.left.target = 200
+		motor.right.target = 200
+		emit pair_run 0
+	end
+
+
+onevent prox
+	when prox.horizontal[2] >= 2000 do
+		motor.left.target = 0
+		motor.right.target = 0
+		emit pair_run 1
+	end
+
+```
  
