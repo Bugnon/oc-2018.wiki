@@ -1,14 +1,13 @@
 [précédent](fin-de-ligne) | [Home](Home) | [suivant](discuter-des-effets)
-# Exercice 5.3 
-## Différents Parcours
+# Exercice 5.3 - Différents Parcours
 
-### Le but de cette exercice est de comprendre de quel genre de code il est nécessaire afin de suivre différent **types** de parcours.
+Le but de cette exercice est de comprendre de quel genre de code il est nécessaire afin de suivre différent **types** de parcours.
 
- #### _Un parcours avec des virages doux:_
+## Un parcours avec des virages doux
 
-##### Afin de suivre un chemin avec des virages doux il faut que quand le rebot détecte qu'il quitte le chemin il réagisse de manière **douce**. C'est-à-dire qu'il faut que le rebot tourne délicatement du sens opposé du détecteur qui ne détecte plus la ligne. 
+Afin de suivre un chemin avec des virages doux il faut que quand le rebot détecte qu'il quitte le chemin il réagisse de manière **douce**. C'est-à-dire qu'il faut que le rebot tourne délicatement du sens opposé du détecteur qui ne détecte plus la ligne. 
 
- ```
+```
 onevent prox
 	when prox.ground.delta[0] >= 450 and prox.ground.delta[1] <= 400 do
 		motor.left.target = 150
@@ -37,9 +36,9 @@ onevent prox
 ![VPL image 1](https://github.com/Bugnon/oc-2018/blob/master/img/parcours-virages-doux.PNG?raw=true)
 
 
-#### _Un parcours avec des virages serrés:_
+## Un parcours avec des virages serrés
 
-##### Afin de suivre un chemin avec des virages serrés il faut que quand le rebot détecte qu'il quitte le chemin il réagisse de manière **rapide**. C'est-à-dire qu'il faut que le rebot tourne rapidement du sens opposé du détecteur qui ne détecte plus la ligne.
+Afin de suivre un chemin avec des virages serrés il faut que quand le rebot détecte qu'il quitte le chemin il réagisse de manière **rapide**. C'est-à-dire qu'il faut que le rebot tourne rapidement du sens opposé du détecteur qui ne détecte plus la ligne.
 
 ```
 onevent prox
