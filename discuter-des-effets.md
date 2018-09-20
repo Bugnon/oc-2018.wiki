@@ -1,4 +1,4 @@
-[Précédent](https://github.com/Bugnon/oc-2018/wiki/differents-parcours)|[Home](https://github.com/Bugnon/oc-2018/wiki)|[Suivant](https://github.com/Bugnon/oc-2018/wiki/code-Morse)
+[Précédent](differents-parcours) | [Home](Home) | [Suivant](code-Morse)
 
 # Ex 5.4 - Discussion des effets
 Discutez les effets que les modifications suivantes au Thymio auraient sur les
