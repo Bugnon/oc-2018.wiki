@@ -1,4 +1,4 @@
-[Précédent](https://github.com/Bugnon/oc-2018/wiki/suivre-une-ligne)|[Home](https://github.com/Bugnon/oc-2018/wiki)|[Suivant](https://github.com/Bugnon/oc-2018/wiki/différents-parcours)
+[Précédent](suivre-une-ligne) | [Home](Home) | [Suivant](différents-parcours)
 
 # Ex 5.2 Fin de ligne
 ## Donnée
