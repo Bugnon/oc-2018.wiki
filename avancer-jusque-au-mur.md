@@ -1,4 +1,4 @@
-[précédent](fin-de-ligne) | [Home](Home) | [suivant](discuter-des-effets)
+[précédent](demarrer-avec-un-son) | [Home](Home) | [suivant](couleurs)
 # Exercice 6.3 
 ## Avancer jusque au mur
 ### Le but de cet exercice est de faire avancer notre Thymio jusqu'un mur à l'aide du programme VPL. 
