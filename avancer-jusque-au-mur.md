@@ -1,7 +1,7 @@
 [précédent](fin-de-ligne) | [Home](Home) | [suivant](discuter-des-effets)
 # Exercice 6.3 
-## **Avancer jusque au mur**
-### _Le but de cet exercice est de faire avancer notre Thymio jusqu'un mur à l'aide du programme VPL._ 
+## Avancer jusque au mur
+### Le but de cet exercice est de faire avancer notre Thymio jusqu'un mur à l'aide du programme VPL. 
 
 Pour commencer, vous devez tout d'abord brancher votre Thymio sur votre ordinateur et ouvrir VPL. Vous décidez de vouloir faire avancer votre robot jusqu'un mur lorsque vous appuyez sur son bouton en forme de triangle voulant aller tout droit. Pour ceci, nous allons glisser sur la colonne d'evènements l'image où les quatre boutons principaux du Thymio sont affichés. 
 
@@ -16,5 +16,5 @@ Pour que le Thymio avance jusqu'un mur, il faut appuyer sur le logo "play" clign
 
 Maintenant, vous pouvez appuyer sur le bouton en forme de triangle et votre Thymio avancera jusqu'à votre mur. 
 
-`Code:`
+Code:
  
