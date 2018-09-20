@@ -1,4 +1,4 @@
-[précédent](capteurs-horizontaux) | [Home](Home) | [suivant](fin-de-ligne)
+[Précédent](capteurs-horizontaux) | [Home](Home) | [Suivant](fin-de-ligne)
 
 # Ex 5.1 Suivre une ligne
 
