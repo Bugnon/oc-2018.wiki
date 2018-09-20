@@ -1,4 +1,4 @@
-[Précédent](suivre-une-ligne) | [Home](Home) | [Suivant](différents-parcours)
+[Précédent](suivre-une-ligne) | [Home](Home) | [Suivant](differents-parcours)
 
 # Ex 5.2 Fin de ligne
 ## Donnée
