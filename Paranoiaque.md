@@ -1,4 +1,4 @@
-[Précédent](https://github.com/Bugnon/oc-2018/wiki/Indecis) | [Home](https://github.com/Bugnon/oc-2018/wiki) | [Suivant](https://github.com/Bugnon/oc-2018/wiki/Entete)
+[Précédent](Indecis) | [Home](home) | [Suivant](Entete)
 
 # Créatures de Braitenberg : Paranoïaque
 
