@@ -16,4 +16,13 @@
 ### Timer
 * Incrémenter : 2
 * Décrémenter : 4
+## Affichage
+Les **leds du cercle** représentent les minutes sauf pour le _chronomètre_ où elles représentent les _secondes_.
 
+Les **leds du devant** représentent les heures sauf pour le _chronomètre_ où elles représentent les _minutes_.
+## Les différents états du robot
+Les différents **modes** sont représentés par les **leds du dessus**.
+* Blanc = Horloge
+* Vert = Alarme
+* Rouge = Chronomètre
+* Bleu = Timer
