@@ -1,7 +1,7 @@
 [Précédent](code-morse) | [Home](Home) | [Suivant](avancer-jusque-au-mur)
 
 # Ex 6.2 - Démarrer avec un son
-
+`http://google.ch`
 Écrivez un programme qui fasse démarrer le robot quand vous frappez dans vos
 mains et le fasse s’arrêter lorsque vous touchez un bouton
 
